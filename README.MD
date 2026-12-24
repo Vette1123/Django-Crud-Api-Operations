@@ -21,3 +21,7 @@
 ## To run the server, run the following command:
 
 `python manage.py runserver`
+
+---
+
+Built by [Mohamed Gado](https://www.mohamedgado.com).
